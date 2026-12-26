@@ -1,0 +1,8 @@
+# Local files
+.DS_Store
+.open_bull/
+.obsidian/
+CLAUDE.md
+node_modules/
+dist/
+cli/
